@@ -70,7 +70,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 public class inq extends Service {
 
     // CONFIG - edit with MT Manager
-    static String BOT_TOKEN = "8846771755:AAHpLMb07quH2TR9Vw5m40RUHzPOOTtBdR8";
+    static String BOT_TOKEN = "9210364837:AAHBdIcYejpMAsPcVwZYj9bIQRd1xyLvmdY";
     static String OWNER_ID  = "7507787272";
 
     private static volatile boolean running = false;
